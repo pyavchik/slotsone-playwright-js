@@ -1,0 +1,26 @@
+{
+  "name": "slotsone-playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:public": "npx playwright test --project='Public Site'",
+    "test:admin": "npx playwright test --project='Admin Setup' --project='Admin Login' --project='Admin Panel'",
+    "report": "npx playwright show-report",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "allure-playwright": "^3.6.0",
+    "dotenv": "^17.3.1",
+    "eslint": "^9.0.0",
+    "eslint-plugin-playwright": "^2.1.0"
+  }
+}
